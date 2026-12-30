@@ -173,7 +173,3 @@ class _BigImageState extends State<BigImage> {
     );
   }
 }
-
-
-// state.imageUrl.isEmpty ? Assets.imagesKing : state.imageUrl,
-
