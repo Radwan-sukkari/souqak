@@ -79,8 +79,9 @@ class _DetailsPageState extends State<DetailsPage> {
                       if (widget.isSchool)
                         SchoolHoursWorkPos(
                           workingHour:
-                              " الدوام من  ${state.data.school?.workingDuration} " ??
-                              "لايوجد ساعات محددة للدوام",
+                              state.data.school?.workingDuration == null
+                                  ? "لايوجد ساعات محددة للدوام"
+                                  : " الدوام من  ${state.data.school!.workingDuration} ",
                         ),
                       BackDetailButton(),
                       // Content column
