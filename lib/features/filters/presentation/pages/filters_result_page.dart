@@ -16,12 +16,12 @@ class FiltersResultPage extends StatefulWidget {
 
   final List<List> filters;
   final String type;
-  int? minPrice;
-  int? maxPrice;
-  String? address;
-  final List?schoolClasses;
+  final int? minPrice;
+  final int? maxPrice;
+  final String? address;
+  final List? schoolClasses;
 
-  FiltersResultPage({
+  const FiltersResultPage({
     super.key,
     required this.filters,
     required this.type,
@@ -123,7 +123,7 @@ class _FiltersResultPageState extends State<FiltersResultPage> {
                             ).textTheme.bodyMedium?.copyWith(
                               color: Theme.of(
                                 context,
-                              ).colorScheme.primary.withOpacity(0.55),
+                              ).colorScheme.primary.withValues(alpha: 0.55),
                             ),
                           ),
                         ],

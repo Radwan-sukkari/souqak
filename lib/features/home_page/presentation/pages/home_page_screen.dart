@@ -1,13 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:flutter_svg/flutter_svg.dart';
 import 'package:go_router/go_router.dart';
 import 'package:ur_comfort_app/common/size.dart';
 import 'package:ur_comfort_app/features/home_page/presentation/manager/home_page/home_page_bloc.dart';
-import 'package:ur_comfort_app/features/home_page/presentation/pages/see_all_page.dart';
 import 'package:ur_comfort_app/features/home_page/presentation/widgets/main_card/main_card_list_view.dart';
 import 'package:ur_comfort_app/features/home_page/presentation/widgets/title_before_cards_home_page_widget.dart';
-import 'package:ur_comfort_app/generated/assets.dart';
 import '../../../../common/app_bar/home_page_app_bar.dart';
 import '../../../../core/di/injection.dart';
 import '../widgets/ad/app_ad.dart';

@@ -22,7 +22,7 @@ class CompetitionsDetail extends StatelessWidget {
           children: [
             Center(
               child: DottedBorder(
-                color: Theme.of(context).colorScheme.primary.withOpacity(0.4),
+                color: Theme.of(context).colorScheme.primary.withValues(alpha: 0.4),
                 strokeWidth: 1.8,
                 dashPattern: const [8, 6],
                 borderType: BorderType.RRect,
@@ -49,8 +49,7 @@ class CompetitionsDetail extends StatelessWidget {
                 final url = competition.url;
                 if (url != null && await canLaunchUrl(Uri.parse(url))) {
                   await launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication);
-                } else {
-                  // Show error or fallback
+                } else if (context.mounted) {
                   ScaffoldMessenger.of(context).showSnackBar(
                     SnackBar(content: Text('لا يمكن فتح الرابط')),
                   );

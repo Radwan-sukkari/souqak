@@ -36,11 +36,10 @@ class ContactUsRow extends StatelessWidget {
                       end: Alignment.bottomRight,
                     ),
                     onPressed: () async {
-                      final phone = state!.data?.phone ?? "";
-                      if (phone != null &&
-                          await canLaunchUrl(Uri.parse('tel:$phone'))) {
+                      final phone = state.data?.phone ?? "";
+                      if (await canLaunchUrl(Uri.parse('tel:$phone'))) {
                         await launchUrl(Uri.parse('tel:$phone'));
-                      } else {
+                      } else if (context.mounted) {
                         ScaffoldMessenger.of(context).showSnackBar(
                           SnackBar(content: Text('تعذر إجراء الاتصال')),
                         );
@@ -54,7 +53,7 @@ class ContactUsRow extends StatelessWidget {
                       Assets.svgsWhatsApp,
                       height: 20,
                       width: 20,
-                      color: Colors.white,
+                      colorFilter: const ColorFilter.mode(Colors.white, BlendMode.srcIn),
                     ),
                     gradient: const LinearGradient(
                       colors: [Color(0xFF25D366), Color(0xFF128C7E)],
@@ -72,7 +71,7 @@ class ContactUsRow extends StatelessWidget {
                           Uri.parse(url),
                           mode: LaunchMode.externalApplication,
                         );
-                      } else {
+                      } else if (context.mounted) {
                         ScaffoldMessenger.of(context).showSnackBar(
                           const SnackBar(content: Text('تعذر فتح واتساب')),
                         );
@@ -108,7 +107,7 @@ class ContactUsRow extends StatelessWidget {
                           Uri.parse(insta),
                           mode: LaunchMode.externalApplication,
                         );
-                      } else {
+                      } else if (context.mounted) {
                         ScaffoldMessenger.of(context).showSnackBar(
                           const SnackBar(content: Text('تعذر فتح انستغرام')),
                         );
@@ -136,7 +135,7 @@ class ContactUsRow extends StatelessWidget {
                           Uri.parse(telegram),
                           mode: LaunchMode.externalApplication,
                         );
-                      } else {
+                      } else if (context.mounted) {
                         ScaffoldMessenger.of(context).showSnackBar(
                           const SnackBar(content: Text('تعذر فتح تيلجرام')),
                         );
@@ -202,7 +201,7 @@ class _AnimatedPressButtonState extends State<AnimatedPressButton> {
             borderRadius: BorderRadius.circular(12),
             boxShadow: [
               BoxShadow(
-                color: Colors.black.withOpacity(0.15),
+                color: Colors.black.withValues(alpha: 0.15),
                 blurRadius: 6,
                 offset: const Offset(0, 3),
               ),

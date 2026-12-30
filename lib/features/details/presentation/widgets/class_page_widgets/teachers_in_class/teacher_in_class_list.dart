@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:ur_comfort_app/features/details/presentation/widgets/class_page_widgets/teachers_in_class/teacher_in_class_widget.dart';
 
-import '../../../../data/models/detail_model.dart';
 import '../../../../data/models/teachers_and_images_class_model.dart';
 
 class TeacherInClassList extends StatelessWidget {

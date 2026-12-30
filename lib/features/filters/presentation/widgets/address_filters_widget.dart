@@ -1,8 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/svg.dart';
 
 import '../../../../common/size.dart';
-import '../../../../core/const/app_image.dart';
 
 class AddressFiltersWidget extends StatelessWidget {
   final TextEditingController controller;
@@ -14,10 +12,10 @@ class AddressFiltersWidget extends StatelessWidget {
       height: height(50),
       width: width(364),
       decoration: BoxDecoration(
-        color: Theme.of(context).colorScheme.surfaceTint.withOpacity(0.07),
+        color: Theme.of(context).colorScheme.surfaceTint.withValues(alpha: 0.07),
         borderRadius: BorderRadius.circular(10),
         border: Border.all(
-          color: Theme.of(context).colorScheme.primary.withOpacity(0.4),
+          color: Theme.of(context).colorScheme.primary.withValues(alpha: 0.4),
           width: 2,
         ),
       ),
@@ -46,7 +44,7 @@ class AddressFiltersWidget extends StatelessWidget {
             child: Icon(
               Icons.location_on_outlined,
               size: 24,
-              color: Theme.of(context).colorScheme.shadow.withOpacity(0.5),
+              color: Theme.of(context).colorScheme.shadow.withValues(alpha: 0.5),
             ),
           ),
         ],

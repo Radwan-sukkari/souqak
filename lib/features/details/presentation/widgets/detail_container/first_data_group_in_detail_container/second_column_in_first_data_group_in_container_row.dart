@@ -20,7 +20,7 @@ class SecondColumnInFirstDataGroupInContainerRow extends StatelessWidget {
       children: [
         SizedBox(height: height(20)),
         Text(
-          " رقم المنتج :  ${urgentDiscount.id ?? "غير متوفر"}",
+          " رقم المنتج :  ${urgentDiscount.id}",
           style: Theme.of(context).textTheme.bodyMedium!.copyWith(
             fontWeight: FontWeight.w400,
             color: Theme.of(context).colorScheme.primary,

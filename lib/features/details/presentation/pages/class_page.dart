@@ -93,7 +93,7 @@ class _ClassPageState extends State<ClassPage> {
                               ),
                             ),
                           ):
-                          state!.data.media.isEmpty
+                          state.data.media.isEmpty
                               ? Container()
                               : BigImage(isVideo: true),
                      state.data.media.isEmpty ? Container() :     ImagesList(media: state.data.media),

@@ -27,6 +27,6 @@ class SevenKg1FirstClassBubble extends StatelessWidget {
         },
         child: SvgPicture.asset(Assets.svgsBuble1),
       ),
-    );;
+    );
   }
 }

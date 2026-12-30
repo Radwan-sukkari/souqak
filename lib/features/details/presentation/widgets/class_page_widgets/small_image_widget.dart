@@ -60,7 +60,7 @@ class SmallImageWidget extends StatelessWidget {
                     child: Icon(
                       Icons.play_circle_fill,
                       size: 30,
-                      color: Colors.black.withOpacity(0.8),
+                      color: Colors.black.withValues(alpha: 0.8),
                     ),
                   )
                       : null,

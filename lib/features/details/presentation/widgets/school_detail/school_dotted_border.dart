@@ -8,7 +8,7 @@ import 'package:ur_comfort_app/features/details/presentation/widgets/school_deta
 import 'package:ur_comfort_app/features/details/presentation/widgets/school_detail/school_classes/schools_bubble_text/seven_first_kg1_class_text.dart';
 import 'package:ur_comfort_app/features/details/presentation/widgets/school_detail/school_classes/schools_bubble_text/ten_fourth_class_text.dart';
 import 'package:ur_comfort_app/features/details/presentation/widgets/school_detail/school_classes/schools_bubble_text/tweleve_six_class_text.dart';
-import 'package:ur_comfort_app/features/details/presentation/widgets/school_detail/school_classes/schools_bubles/eight_second-class_bubble.dart';
+import 'package:ur_comfort_app/features/details/presentation/widgets/school_detail/school_classes/schools_bubles/eight_second_class_bubble.dart';
 import 'package:ur_comfort_app/features/details/presentation/widgets/school_detail/school_classes/schools_bubles/eleven_five_kg3_class_bubble.dart';
 import 'package:ur_comfort_app/features/details/presentation/widgets/school_detail/school_classes/schools_bubles/nine_third_kg3_class_bubble.dart';
 import 'package:ur_comfort_app/features/details/presentation/widgets/school_detail/school_classes/schools_bubles/seven_kg1_first_class_bubble.dart';
@@ -16,7 +16,6 @@ import 'package:ur_comfort_app/features/details/presentation/widgets/school_deta
 import 'package:ur_comfort_app/features/details/presentation/widgets/school_detail/school_classes/schools_bubles/twelve_six_class_bubble.dart';
 import 'package:ur_comfort_app/features/home_page/data/models/urgent_discount_model.dart';
 import '../../../../../common/size.dart';
-import '../../../data/models/detail_model.dart';
 
 class SchoolDottedBorder extends StatefulWidget {
   final UrgentDiscount urgentDiscount;
@@ -54,7 +53,7 @@ class _SchoolDottedBorderState extends State<SchoolDottedBorder> {
   Widget build(BuildContext context) {
     return DottedBorder(
       padding: EdgeInsets.all(0),
-      color: Theme.of(context).colorScheme.primary.withOpacity(0.4),
+      color: Theme.of(context).colorScheme.primary.withValues(alpha: 0.4),
       strokeWidth: 2,
       dashPattern: const [4, 6],
       borderType: BorderType.RRect,

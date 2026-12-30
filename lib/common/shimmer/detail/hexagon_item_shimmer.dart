@@ -20,7 +20,7 @@ class HexagonItemShimmer extends StatelessWidget {
             rotate: 90.0,
             boxShadows: [
               PolygonBoxShadow(
-                color: Theme.of(context).shadowColor.withOpacity(0.8),
+                color: Theme.of(context).shadowColor.withValues(alpha: 0.8),
                 elevation: 5.0,
               ),
               PolygonBoxShadow(color: Colors.grey, elevation: 2.0),

@@ -7,7 +7,6 @@ import '../../manager/filter/filter_bloc.dart';
 import 'filter_card_row.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import 'filter_card_row.dart';
 
 class FiltersHomePageCard extends StatelessWidget {
   final int index;
@@ -50,7 +49,7 @@ class FiltersHomePageCard extends StatelessWidget {
                           width: 1.6,
                         )
                         : null,
-                color: Theme.of(context).primaryColor.withOpacity(0.22),
+                color: Theme.of(context).primaryColor.withValues(alpha: 0.22),
                 borderRadius: BorderRadius.circular(40),
               ),
               child: FilterCardRow(category: category),

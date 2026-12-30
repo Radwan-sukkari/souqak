@@ -62,7 +62,7 @@ class _SplashScreenState extends State<SplashScreen> {
                 width: width(320),
               )
                   .animate()
-                  .shimmer(duration: 700.ms, delay: 300.ms, color: Colors.white.withOpacity(0.8))
+                  .shimmer(duration: 700.ms, delay: 300.ms, color: Colors.white.withValues(alpha: 0.8))
                   .slide(begin: const Offset(-1, 0), duration: 700.ms, curve: Curves.easeOut)
                   .fadeIn(duration: 700.ms),
             ],

@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:ur_comfort_app/common/size.dart';
 import 'package:ur_comfort_app/features/details/presentation/pages/details_page.dart';
-import 'package:ur_comfort_app/features/details/presentation/pages/schools_detail_page.dart';
 import 'package:ur_comfort_app/features/home_page/data/models/urgent_discount_model.dart';
 
 import '../../../../../../generated/assets.dart';

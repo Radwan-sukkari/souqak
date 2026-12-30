@@ -18,7 +18,7 @@ class DottedSection extends StatelessWidget {
 
       DottedBorder(
         padding: EdgeInsets.all(0),
-        color: Theme.of(context).colorScheme.primary.withOpacity(0.4),
+        color: Theme.of(context).colorScheme.primary.withValues(alpha: 0.4),
         strokeWidth: 2.5,
         dashPattern: const [10, 6],
         borderType: BorderType.RRect,
@@ -36,7 +36,7 @@ class DottedSection extends StatelessWidget {
                 BoxShadow(
                   offset: Offset(0, 2),
                   blurRadius: 11,
-                  color: Theme.of(context).colorScheme.shadow.withOpacity(0.1),
+                  color: Theme.of(context).colorScheme.shadow.withValues(alpha: 0.1),
                 ),
               ],
             ),

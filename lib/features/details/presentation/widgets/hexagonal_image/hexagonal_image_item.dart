@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_polygon/flutter_polygon.dart';
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:ur_comfort_app/features/details/presentation/widgets/hexagonal_image/vido_palyer.dart';
-import 'package:ur_comfort_app/features/home_page/data/models/urgent_discount_model.dart';
 import 'package:ur_comfort_app/features/details/data/models/detail_model.dart';
 import '../../../../../common/size.dart';
 
@@ -164,7 +163,7 @@ class HexagonItem extends StatelessWidget {
               rotate: 90.0,
               boxShadows: [
                 PolygonBoxShadow(
-                  color: Theme.of(context).shadowColor.withOpacity(0.8),
+                  color: Theme.of(context).shadowColor.withValues(alpha: 0.8),
                   elevation: 5.0,
                 ),
                 PolygonBoxShadow(color: Colors.grey, elevation: 2.0),
@@ -194,7 +193,7 @@ class HexagonItem extends StatelessWidget {
                       Center(
                         child: Icon(Icons.play_circle_fill,
                             size: 30,
-                            color: Colors.white.withOpacity(0.8)),
+                            color: Colors.white.withValues(alpha: 0.8)),
                       ),
                   ],
                 ),
@@ -206,10 +205,10 @@ class HexagonItem extends StatelessWidget {
                 borderRadius: 8.0,
                 rotate: 90.0,
                 child: Container(
-                  color: Colors.black.withOpacity(0.35),
+                  color: Colors.black.withValues(alpha: 0.35),
                   alignment: Alignment.center,
                   child: Text(
-                    "+${stackCount}",
+                    "+$stackCount",
                     style: Theme.of(context).textTheme.headlineSmall!.copyWith(
                       fontWeight: FontWeight.w400,
                       color: Theme.of(context).colorScheme.onPrimary,

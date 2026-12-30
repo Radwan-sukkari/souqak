@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:ur_comfort_app/features/home_page/data/models/urgent_discount_model.dart';
 import '../../../../../common/size.dart';
-import '../../../data/models/detail_model.dart';
 import 'hexagonal_image_item.dart';
 
 class HexagonalItems extends StatelessWidget {

@@ -80,7 +80,7 @@ class AppTheme {
           toolbarHeight: 70,
           titleTextStyle: TextStyle(
               fontSize: FontSize.titleLarge, color: lightScheme().shadow),
-          color: lightScheme().surface,
+          backgroundColor: lightScheme().surface,
           iconTheme: IconThemeData(color: lightScheme().shadow, size: 32),
         ),
         iconTheme: const IconThemeData(size: 16),

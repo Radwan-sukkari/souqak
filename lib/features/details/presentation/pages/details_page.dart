@@ -1,8 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:flutter_svg/flutter_svg.dart';
-import 'package:go_router/go_router.dart';
-import 'package:ur_comfort_app/common/size.dart';
 import 'package:ur_comfort_app/core/bloc/app_state_bloc.dart';
 import 'package:ur_comfort_app/core/bloc/bloc_state_data_builder.dart';
 import 'package:ur_comfort_app/features/details/data/models/detail_model.dart';
@@ -78,11 +75,11 @@ class _DetailsPageState extends State<DetailsPage> {
                       if (!widget.isSchool) DetailPrice1(),
                       if (!widget.isSchool) DetailPrice2(),
                       if (!widget.isSchool)
-                        DetailPriceText(price: state?.data.price ?? 0),
+                        DetailPriceText(price: state.data.price ?? 0),
                       if (widget.isSchool)
                         SchoolHoursWorkPos(
                           workingHour:
-                              " الدوام من  ${state?.data.school?.workingDuration} " ??
+                              " الدوام من  ${state.data.school?.workingDuration} " ??
                               "لايوجد ساعات محددة للدوام",
                         ),
                       BackDetailButton(),

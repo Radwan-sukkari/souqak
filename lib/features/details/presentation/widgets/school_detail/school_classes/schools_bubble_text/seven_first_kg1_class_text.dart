@@ -1,10 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/svg.dart';
 import 'package:go_router/go_router.dart';
 import 'package:ur_comfort_app/features/details/presentation/pages/class_page.dart';
 
 import '../../../../../../../common/size.dart';
-import '../../../../../../../generated/assets.dart';
 
 class SevenFirstKg1ClassText extends StatelessWidget {
   final String text;

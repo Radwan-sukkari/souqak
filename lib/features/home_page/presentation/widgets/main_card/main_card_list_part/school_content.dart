@@ -3,9 +3,6 @@ import 'package:ur_comfort_app/common/name_with_marquee.dart';
 
 import '../../../../../../common/size.dart';
 import '../../../../data/models/category_classes/education.dart';
-import '../../../../data/models/urgent_discount_model.dart';
-import 'main_card_list_widget.dart';
-import 'main_card_list_widget_content.dart';
 
 class SchoolContent extends StatelessWidget {
   final School school;
@@ -22,13 +19,13 @@ class SchoolContent extends StatelessWidget {
         decoration: BoxDecoration(
           color:  Colors.white,
           borderRadius: BorderRadius.circular(20),
-          border: Border.all(color: Theme.of(context).colorScheme.onSurface.withOpacity(0.2)),
+          border: Border.all(color: Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.2)),
           boxShadow: [
             BoxShadow(
               blurRadius: 0.2,
               spreadRadius: 0,
               offset: Offset(0.1, 0.1),
-              color: Theme.of(context).colorScheme.shadow.withOpacity(0.22),
+              color: Theme.of(context).colorScheme.shadow.withValues(alpha: 0.22),
             ),
           ],
         ),

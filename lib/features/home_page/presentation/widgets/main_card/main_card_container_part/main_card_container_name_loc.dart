@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:ur_comfort_app/common/name_with_marquee.dart';
 import 'package:ur_comfort_app/features/home_page/data/models/urgent_discount_model.dart';
 
 import '../../../../../../common/size.dart';

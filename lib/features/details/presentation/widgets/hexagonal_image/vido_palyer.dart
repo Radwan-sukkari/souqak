@@ -22,8 +22,9 @@ class _VideoPlayerWidgetState extends State<VideoPlayerWidget> {
   }
 
   Future<void> _initializePlayer() async {
-    _videoController = VideoPlayerController.network(widget.videoUrl);
+    _videoController = VideoPlayerController.networkUrl(Uri.parse(widget.videoUrl));
     await _videoController.initialize();
+    if (!mounted) return;
 
     _chewieController = ChewieController(
       videoPlayerController: _videoController,

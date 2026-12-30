@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:ur_comfort_app/features/home_page/data/models/urgent_discount_model.dart';
 
 import '../../../../../../common/size.dart';
 import '../../../../data/models/category_classes/estate.dart';
@@ -17,17 +16,17 @@ class EstateContent extends StatelessWidget {
       child: Row(
         children: [
           estate.area!= null
-              ? MainCardListWidget(title: "المساحة  ${estate.area.toString()} " ?? "")
+              ? MainCardListWidget(title: "المساحة  ${estate.area.toString()} ")
               : SizedBox.shrink(),
           SizedBox(width: width(8),),
 
           estate.rooms != null
-              ? MainCardListWidget(title: "عدد الغرف  ${estate.rooms.toString()} " ?? "")
+              ? MainCardListWidget(title: "عدد الغرف  ${estate.rooms.toString()} ")
               : SizedBox.shrink(),
           SizedBox(width: width(8),),
 
           estate.floor != null
-              ? MainCardListWidget(title: "الطابق  ${estate.floor.toString()} " ?? "")
+              ? MainCardListWidget(title: "الطابق  ${estate.floor.toString()} ")
               : SizedBox.shrink(),
             estate.type != null
               ? MainCardListWidget(title: "النوع: ${estate.type}")

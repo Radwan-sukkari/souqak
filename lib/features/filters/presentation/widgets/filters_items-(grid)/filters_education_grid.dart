@@ -3,7 +3,6 @@ import 'package:go_router/go_router.dart';
 import 'package:ur_comfort_app/common/animations/colum_animations.dart';
 import 'package:ur_comfort_app/common/main_button.dart';
 import 'package:ur_comfort_app/common/size.dart';
-import 'package:ur_comfort_app/features/filters/data/models/get_filters_model.dart';
 import 'package:ur_comfort_app/features/filters/presentation/widgets/filter_widget.dart';
 import '../../pages/filters_result_page.dart';
 import '../address_filters_widget.dart';

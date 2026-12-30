@@ -5,7 +5,7 @@ import 'package:ur_comfort_app/generated/assets.dart';
 
 import 'category_product_container.dart';
 import 'main_card_container_part/main_card_container_part.dart';
-import 'main_card_container_see_all/main-card_container_see_all.dart';
+import 'main_card_container_see_all/main_card_container_see_all.dart';
 import 'new_price/new_price.dart';
 import 'new_price/new_price_text.dart';
 

@@ -12,7 +12,7 @@ import '../../../data/models/ad_model.dart';
 import '../../pages/ad_detail.dart';
 
 class AppAd extends StatelessWidget {
-  const AppAd({Key? key}) : super(key: key);
+  const AppAd({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -94,37 +94,6 @@ class AppAd extends StatelessWidget {
           },
         );
       },
-    );
-  }
-}
-
-class _LoadingAd extends StatelessWidget {
-  const _LoadingAd({Key? key}) : super(key: key);
-
-  @override
-  Widget build(BuildContext context) {
-    return SizedBox(
-      width: width(241),
-      height: height(130),
-      child: const Center(child: CircularProgressIndicator()),
-    );
-  }
-}
-
-class _NoAdsAvailable extends StatelessWidget {
-  const _NoAdsAvailable({Key? key}) : super(key: key);
-
-  @override
-  Widget build(BuildContext context) {
-    return SizedBox(
-      width: width(241),
-      height: height(130),
-      child: Center(
-        child: Text(
-          'No ads available',
-          style: Theme.of(context).textTheme.bodyMedium,
-        ),
-      ),
     );
   }
 }

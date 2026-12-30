@@ -22,7 +22,7 @@ class TeacherInClassWidget extends StatelessWidget {
           BoxShadow(
             offset: Offset(0, 4),
             blurRadius: 4.1,
-            color: Theme.of(context).colorScheme.shadow.withOpacity(0.22),
+            color: Theme.of(context).colorScheme.shadow.withValues(alpha: 0.22),
           ),
         ],
         color: Theme.of(context).colorScheme.onPrimary,
@@ -47,7 +47,7 @@ class TeacherInClassWidget extends StatelessWidget {
           // صورة المعلم
           isValidImage
               ? CachedNetworkImage(
-            imageUrl: imageUrl!,
+            imageUrl: imageUrl,
             width: width(69),
             height: height(68),
             fit: BoxFit.cover,

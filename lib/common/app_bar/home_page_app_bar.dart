@@ -13,7 +13,7 @@ class HomePageAppBar extends StatelessWidget implements PreferredSizeWidget {
     return AppBar(
       clipBehavior: Clip.none,
       elevation: 1,
-      shadowColor: Colors.black.withOpacity(0.40 ),
+      shadowColor: Colors.black.withValues(alpha: 0.40 ),
       centerTitle: true,
       title:Padding(
         padding: const EdgeInsets.only(top: 8),
@@ -38,6 +38,7 @@ class HomePageAppBar extends StatelessWidget implements PreferredSizeWidget {
       ],
     );
   }
+  @override
   Size get preferredSize => Size.fromHeight(kToolbarHeight + 10); // ← هذا السطر هو المهم
 
 }

@@ -1,6 +1,6 @@
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/flutter_svg.dart'; // لو كنت تستخدم SVG أضفه
+// لو كنت تستخدم SVG أضفه
 import '../../../../../../common/size.dart';
 import '../../../../../../generated/assets.dart';
 

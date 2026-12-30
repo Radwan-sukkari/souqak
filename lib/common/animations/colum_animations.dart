@@ -11,7 +11,7 @@ class ColumnAnimations extends StatelessWidget {
   final double horizontalOffset;
   final MainAxisAlignment mainAxisAlignment;
   final CrossAxisAlignment crossAxisAlignment;
-final double spacing;
+  final double spacing;
   const ColumnAnimations({
     super.key,
     required this.duration,
@@ -21,14 +21,14 @@ final double spacing;
     required this.horizontalOffset,
     this.mainAxisAlignment = MainAxisAlignment.start,
     this.crossAxisAlignment = CrossAxisAlignment.start,
-     this.spacing=0,
+    this.spacing = 0,
   });
 
   @override
   Widget build(BuildContext context) {
     return AnimationLimiter(
       child: Column(
-        spacing:height(spacing??0) ,
+        spacing: height(spacing),
         mainAxisAlignment: mainAxisAlignment,
         crossAxisAlignment: crossAxisAlignment,
         children: AnimationConfiguration.toStaggeredList(

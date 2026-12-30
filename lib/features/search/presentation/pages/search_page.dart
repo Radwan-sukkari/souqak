@@ -138,7 +138,7 @@ class _SearchPageState extends State<SearchPage> {
                                   ).textTheme.bodyLarge!.copyWith(
                                     color: Theme.of(
                                       context,
-                                    ).colorScheme.primary.withOpacity(0.65),
+                                    ).colorScheme.primary.withValues(alpha: 0.65),
                                   ),
                                 ),
                               ],
@@ -184,7 +184,7 @@ class _SearchPageState extends State<SearchPage> {
                                                 color: Theme.of(context)
                                                     .colorScheme
                                                     .primary
-                                                    .withOpacity(0.65),
+                                                    .withValues(alpha: 0.65),
                                               ),
                                             ),
                                           ],

@@ -1,12 +1,6 @@
-import 'dart:ui';
 
 import 'package:flutter/material.dart';
-import 'package:ur_comfort_app/features/details/presentation/widgets/school_detail/school_hours_work_pos.dart';
 
-import '../widgets/back_button.dart';
-import '../widgets/detail_container/detail_container.dart';
-import '../widgets/detail_container/detail_container_column.dart';
-import '../widgets/detail_container/detail_main_image.dart';
 
 class SchoolsDetailsPage extends StatelessWidget {
   final String slug;

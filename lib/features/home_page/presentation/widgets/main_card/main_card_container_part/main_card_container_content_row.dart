@@ -1,13 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:ur_comfort_app/common/name_with_marquee.dart';
 import 'package:ur_comfort_app/common/size.dart';
 import 'package:ur_comfort_app/features/home_page/data/models/urgent_discount_model.dart';
 
 import '../../../../../../generated/assets.dart';
 import 'main_card_conatiner_row_icon.dart';
 import 'main_card_container_name_loc.dart';
-import 'main_card_container_row_price.dart';
 
 class MainCardContainerContentRow extends StatelessWidget {
   final bool isHomePage;

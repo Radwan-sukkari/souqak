@@ -55,14 +55,14 @@ class MainCardListWidget extends StatelessWidget {
           color: Colors.white,
           borderRadius: BorderRadius.circular(20),
           border: Border.all(
-            color: Theme.of(context).colorScheme.onSurface.withOpacity(0.2),
+            color: Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.2),
           ),
           boxShadow: [
             BoxShadow(
               blurRadius: 0.2,
               spreadRadius: 0,
               offset: Offset(0.1, 0.1),
-              color: Theme.of(context).colorScheme.shadow.withOpacity(0.22),
+              color: Theme.of(context).colorScheme.shadow.withValues(alpha: 0.22),
             ),
           ],
         ),

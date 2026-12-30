@@ -9,7 +9,6 @@ import 'package:ur_comfort_app/features/details/data/models/teachers_and_images_
 import '../../../../core/api/app_repository.dart';
 import '../../../../core/di/injection.dart';
 import '../../../../core/errors/network.dart';
-import '../../../home_page/data/data_sources/home_data_source.dart';
 import '../../domain/repositories/detail_repo.dart';
 @LazySingleton(as: DetailRepo)
 class DetailRepoImp implements DetailRepo {

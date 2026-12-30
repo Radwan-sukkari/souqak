@@ -3,7 +3,6 @@ import 'package:ur_comfort_app/common/size.dart';
 import 'package:ur_comfort_app/features/home_page/data/models/urgent_discount_model.dart';
 import 'package:ur_comfort_app/features/home_page/presentation/widgets/main_card/main_card_list_part/main_card_list_part.dart';
 
-import '../main_card_container_see_all/main-card_container_see_all.dart';
 import 'main_card_container_content_row.dart';
 
 class MainCardContainerContent extends StatelessWidget {
@@ -25,7 +24,7 @@ class MainCardContainerContent extends StatelessWidget {
           urgentDiscount: urgentDiscount,
         ),
         Divider(
-          color: Theme.of(context).colorScheme.onSurface.withOpacity(0.2),
+          color: Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.2),
           thickness: 1.4,
         ),
         MainCardListPart(

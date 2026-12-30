@@ -40,7 +40,7 @@ class FiltersHomePageListView extends StatelessWidget {
                       onChanged: onChanged,
                     ).animate(delay: (170 * index).ms) // Apply delay directly
                         .fade(duration: 300.ms)
-                        .slideX(begin: 0.2, curve: Curves.easeInOut);;
+                        .slideX(begin: 0.2, curve: Curves.easeInOut);
                   },
                 ),
               );

@@ -58,7 +58,7 @@ final String iconUrl;
                 Assets.svgsCategorySvg,
                 height: height(12),
                 width: width(12),
-                color: Theme.of(context).primaryColor,
+                colorFilter: ColorFilter.mode(Theme.of(context).primaryColor, BlendMode.srcIn),
               ),
               SizedBox(width: width(8)),
               Text(
@@ -84,7 +84,7 @@ final String iconUrl;
                   Assets.svgsLoacation,
                   height: height(12),
                   width: width(12),
-                  color: Theme.of(context).primaryColor,
+                  colorFilter: ColorFilter.mode(Theme.of(context).primaryColor, BlendMode.srcIn),
                 ),
               ),
               SizedBox(width: width(8)),

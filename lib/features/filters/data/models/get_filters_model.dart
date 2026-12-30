@@ -4,7 +4,6 @@
 
 import 'dart:convert';
 
-import 'package:ur_comfort_app/features/home_page/data/models/urgent_discount_model.dart';
 
 GetFiltersModel getFiltersModelFromJson(String str) =>
     GetFiltersModel.fromJson(json.decode(str));

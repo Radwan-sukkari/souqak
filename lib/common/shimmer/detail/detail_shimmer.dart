@@ -122,7 +122,7 @@ class DetailShimmer extends StatelessWidget {
               padding: const EdgeInsets.all(1.0),
               child: DottedBorder(
                 padding: EdgeInsets.all(0),
-                color: Theme.of(context).colorScheme.primary.withOpacity(0.4),
+                color: Theme.of(context).colorScheme.primary.withValues(alpha: 0.4),
                 strokeWidth: 2.8,
                 dashPattern: const [10, 6],
                 borderType: BorderType.RRect,

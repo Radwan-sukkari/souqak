@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_animate/flutter_animate.dart';
-import 'package:ur_comfort_app/common/size.dart';
-import 'package:url_launcher/url_launcher.dart';
 import 'package:ur_comfort_app/common/app_bar/seond_app_bar.dart';
 
 class AboutAppPage extends StatelessWidget {
@@ -13,7 +11,6 @@ class AboutAppPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
-    final colorScheme = Theme.of(context).colorScheme;
 
     return Scaffold(
       appBar: SecondAppBar(title: "حول التطبيق"),
@@ -81,22 +78,5 @@ class AboutAppPage extends StatelessWidget {
         .animate(delay: (180).ms)
         .fade(duration: 300.ms)
         .slideX(begin: 0.2, curve: Curves.easeOut);
-  }
-
-  Widget _linkRow(String title, String url, TextStyle style) {
-    return GestureDetector(
-      onTap: () async {
-        final uri = Uri.parse(url);
-        if (await canLaunchUrl(uri)) {
-          await launchUrl(uri, mode: LaunchMode.externalApplication);
-        } else {
-          debugPrint("❌ Cannot launch URL: $url");
-        }
-      },
-      child: Padding(
-        padding: const EdgeInsets.symmetric(vertical: 2.0),
-        child: Text("🔗 $title", style: style),
-      ),
-    );
   }
 }

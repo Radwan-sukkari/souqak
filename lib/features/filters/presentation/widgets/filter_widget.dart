@@ -39,7 +39,7 @@ class FilterWidget<T> extends StatefulWidget {
 }
 
 class _FilterWidgetState<T> extends State<FilterWidget<T>> {
-  List<T> _selectedItems = [];
+  final List<T> _selectedItems = [];
 
   void _showMultiSelectDialog() {
     showDialog(

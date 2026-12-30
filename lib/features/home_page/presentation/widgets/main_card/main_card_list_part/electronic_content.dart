@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:ur_comfort_app/features/home_page/data/models/urgent_discount_model.dart';
 import 'package:ur_comfort_app/features/home_page/presentation/widgets/main_card/main_card_list_part/main_card_list_widget.dart';
 
 import '../../../../../../common/size.dart';

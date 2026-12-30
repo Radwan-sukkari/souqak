@@ -5,7 +5,6 @@ import 'package:ur_comfort_app/features/details/presentation/widgets/class_page_
 
 import '../../../../../common/size.dart';
 import '../../manager/image_display/display_image_bloc.dart';
-import '../../pages/class_page.dart';
 
 class ImagesList extends StatelessWidget {
   final List<PrimaryImage>media;

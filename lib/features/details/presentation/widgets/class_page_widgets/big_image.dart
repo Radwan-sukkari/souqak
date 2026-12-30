@@ -50,13 +50,14 @@ class _BigImageState extends State<BigImage> {
       await _disposeVideoControllers();
 
       _videoController = url.startsWith('http')
-          ? VideoPlayerController.network(url)
+          ? VideoPlayerController.networkUrl(Uri.parse(url))
           : VideoPlayerController.asset(url);
 
       // Add listener to detect when video ends
       _videoController!.addListener(_videoListener);
 
       await _videoController!.initialize();
+      if (!mounted) return;
 
       _chewieController = ChewieController(
         videoPlayerController: _videoController!,
@@ -109,7 +110,7 @@ class _BigImageState extends State<BigImage> {
           ),
           child: Padding(
             padding: EdgeInsets.symmetric(vertical: height(2)),
-            child: Container(
+            child: SizedBox(
               height: height(widget.isVideo?400:  200),
               width: double.infinity,
               child: _buildContent(state),

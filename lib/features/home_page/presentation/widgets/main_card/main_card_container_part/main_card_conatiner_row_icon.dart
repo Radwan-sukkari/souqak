@@ -18,7 +18,7 @@ class MainCardContainerRowIcon extends StatelessWidget {
         decoration: BoxDecoration(
           shape: BoxShape.circle,
           border: Border.all(
-            color: Theme.of(context).primaryColor.withOpacity(0.40),
+            color: Theme.of(context).primaryColor.withValues(alpha: 0.40),
             width: 1.1,
           ),
         ),

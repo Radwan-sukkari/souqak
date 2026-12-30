@@ -33,11 +33,11 @@ class AdDetail extends StatelessWidget {
                 child: Padding(
                   padding:  EdgeInsets.all(4),
                   child: Hero(
-                    tag: ad.id??"",
+                    tag: ad.id,
                     child: ClipRRect(
                       borderRadius: BorderRadius.circular(15),
                       child: CachedNetworkImage(
-                        imageUrl: ad.image?.url??"",
+                        imageUrl: ad.image.url,
                         height: height(520),
                         width: double.infinity,
                         fit: BoxFit.contain,
@@ -62,7 +62,7 @@ class AdDetail extends StatelessWidget {
               // Second dotted border for text content
               DottedBorder(
                 padding: EdgeInsets.all(16),
-                color: Theme.of(context).colorScheme.primary.withOpacity(0.4),
+                color: Theme.of(context).colorScheme.primary.withValues(alpha: 0.4),
                 strokeWidth: 2.5,
                 dashPattern: const [10, 6],
                 borderType: BorderType.RRect,
@@ -73,7 +73,7 @@ class AdDetail extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        ad.title??"",
+                        ad.title,
                         style: Theme.of(context).textTheme.titleMedium!.copyWith(
                           fontWeight: FontWeight.w500,
                         ),

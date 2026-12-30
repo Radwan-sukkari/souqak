@@ -25,7 +25,7 @@ class MainCardContainerPart extends StatelessWidget {
               blurRadius: 4.0,
               spreadRadius: 0,
               offset: Offset(0, 1),
-              color: Theme.of(context).colorScheme.shadow.withOpacity(0.22),
+              color: Theme.of(context).colorScheme.shadow.withValues(alpha: 0.22),
             ),
           ],
           borderRadius: BorderRadius.circular(16),

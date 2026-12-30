@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/flutter_svg.dart';
 import 'package:ur_comfort_app/common/name_with_marquee.dart';
 import 'package:ur_comfort_app/common/size.dart';
 

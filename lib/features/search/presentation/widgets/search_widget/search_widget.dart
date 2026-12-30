@@ -40,7 +40,7 @@ class SearchWidget extends StatelessWidget {
               BoxShadow(
                 offset: Offset(0, 2),
                 blurRadius: 6,
-                color: Theme.of(context).colorScheme.shadow.withOpacity(0.25),
+                color: Theme.of(context).colorScheme.shadow.withValues(alpha: 0.25),
               ),
             ],
           ),

@@ -86,7 +86,7 @@ class _AreaRangeSelectorState extends State<AreaRangeSelector> {
           activeColor: Theme.of(context).colorScheme.secondary,
           inactiveColor: Theme.of(
             context,
-          ).colorScheme.secondary.withOpacity(0.3),
+          ).colorScheme.secondary.withValues(alpha: 0.3),
         ),
       ],
     );

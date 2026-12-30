@@ -34,6 +34,7 @@ class SecondAppBar extends StatelessWidget  implements PreferredSizeWidget {
       ],
     );
   }
+  @override
   Size get preferredSize => Size.fromHeight(kToolbarHeight + 10); // ← هذا السطر هو المهم
 
 }

@@ -9,7 +9,7 @@ class NameWithMarquee extends StatelessWidget {
   final double heightText;
   final int marqueeCondition;
 
-  NameWithMarquee({
+  const NameWithMarquee({
     super.key,
     required this.text,
     this.widthMarquee = 200,

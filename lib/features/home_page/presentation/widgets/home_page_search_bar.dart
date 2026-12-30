@@ -20,10 +20,10 @@ class HomePageSearchBar extends StatelessWidget {
         height: height(50),
         width: width(364),
         decoration: BoxDecoration(
-          color: Theme.of(context).colorScheme.surfaceTint.withOpacity(0.35),
+          color: Theme.of(context).colorScheme.surfaceTint.withValues(alpha: 0.35),
           borderRadius: BorderRadius.circular(46),
           border: Border.all(
-            color: Theme.of(context).colorScheme.primary.withOpacity(0.2),
+            color: Theme.of(context).colorScheme.primary.withValues(alpha: 0.2),
             width: 2,
           ),
         ),

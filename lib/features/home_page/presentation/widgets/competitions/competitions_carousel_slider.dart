@@ -1,6 +1,5 @@
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_animate/flutter_animate.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:ur_comfort_app/common/size.dart';
 import 'package:ur_comfort_app/core/bloc/app_state_bloc.dart';

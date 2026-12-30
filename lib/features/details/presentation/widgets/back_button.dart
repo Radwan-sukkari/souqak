@@ -24,7 +24,7 @@ class BackDetailButton extends StatelessWidget {
                 blurRadius: 7.0,
                 spreadRadius: 0,
                 offset: Offset(2, 5),
-                color: Theme.of(context).colorScheme.shadow.withOpacity(0.25),
+                color: Theme.of(context).colorScheme.shadow.withValues(alpha: 0.25),
               ),
             ],
             shape: BoxShape.circle,

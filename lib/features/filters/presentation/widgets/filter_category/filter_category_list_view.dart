@@ -9,10 +9,8 @@ import 'package:ur_comfort_app/features/filters/presentation/manager/select_cate
 import 'package:ur_comfort_app/features/filters/presentation/widgets/filter_category/filter_category_card.dart';
 import 'package:ur_comfort_app/features/home_page/data/models/category_model.dart';
 import 'package:ur_comfort_app/features/home_page/presentation/manager/home_page/home_page_bloc.dart';
-import 'package:ur_comfort_app/features/home_page/presentation/widgets/category_widgets/category_card.dart';
 
 import '../../../../../core/di/injection.dart';
-import '../../manager/filters/filters_bloc.dart';
 
 class FiltersCategoryListView extends StatefulWidget {
   final String? excludeCondition;
