@@ -1,0 +1,9 @@
+groups:
+  images:
+    path: assets/images/
+    class_name: Images
+    types: [ .png, .jpg, .jpeg, .webp, .bmp ]  # Removed .webm (video) and .svg (vector)
+  vectors:
+    path: assets/svgs/
+    class_name: AppSvgs
+    types: [ .svg ]  # SVG-specific group

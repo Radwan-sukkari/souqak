@@ -1,0 +1,38 @@
+{
+  "category": [
+    {
+      "id_name": "",
+      "title": "الكل",
+      "image_url": "assets/images/logo.png",
+      "icon": "assets/images/category/estate_icon.svg"
+    },
+
+    {
+      "id_name": "estate",
+      "title": "عقارات",
+      "image_url": "assets/images/e.png",
+      "icon": "assets/images/category/estate_icon.svg"
+    },
+    {
+      "id_name": "car",
+      "title": "سيارات",
+      "image_url": "assets/images/c.png",
+      "icon": "assets/images/category/car_svg.svg"
+    },
+    {
+      "id_name": "farm",
+      "title": "مزارع",
+      "image_url": "assets/images/e.png",
+      "icon": "assets/images/category/Frame_icon.svg"
+    },
+    {
+      "id_name": "building",
+      "title": "مواد بناء والديكور",
+      "image_url": "assets/images/bu.png",
+      "icon": "assets/svgs/b.svg"
+    }
+
+  ]
+}
+
+
