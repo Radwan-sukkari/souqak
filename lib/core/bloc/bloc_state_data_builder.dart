@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:ur_comfort_app/generated/assets.dart';
-import '../../../../../core/bloc/app_state_bloc.dart';
+import 'app_state_bloc.dart';
 import '../../common/size.dart';
 
 class BlocStateDataBuilder<T> extends StatelessWidget {

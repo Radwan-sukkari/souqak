@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_polygon/flutter_polygon.dart';
-import '../../../../../common/size.dart';
+import '../../size.dart';
 
 class HexagonItemShimmer extends StatelessWidget {
   const HexagonItemShimmer({super.key});
