@@ -12,7 +12,6 @@
 import 'package:dio/dio.dart' as _i361;
 import 'package:get_it/get_it.dart' as _i174;
 import 'package:injectable/injectable.dart' as _i526;
-import 'package:logger/logger.dart' as _i974;
 
 import '../../features/details/data/data_sources/detail_date_source.dart'
     as _i30;
@@ -67,13 +66,12 @@ extension GetItInjectableX on _i174.GetIt {
     gh.factory<_i361.BaseOptions>(() => appModule.dioOption);
     gh.factory<_i550.DisplayImageBloc>(() => _i550.DisplayImageBloc());
     gh.factory<_i487.SelectCategoryBloc>(() => _i487.SelectCategoryBloc());
-    gh.singleton<_i974.Logger>(() => appModule.logger);
     gh.factory<_i688.NetworkInfo>(() => _i688.NetworkInfoImpl());
     gh.factory<_i1.NetworkRepository>(
       () => _i1.NetworkRepository(networkInfo: gh<_i688.NetworkInfo>()),
     );
     gh.lazySingleton<_i361.Dio>(
-      () => appModule.dio(gh<_i361.BaseOptions>(), gh<_i974.Logger>()),
+      () => appModule.dio(gh<_i361.BaseOptions>()),
     );
     gh.factory<_i30.DetailDataSource>(
       () => _i30.DetailDataSource(dio: gh<_i361.Dio>()),

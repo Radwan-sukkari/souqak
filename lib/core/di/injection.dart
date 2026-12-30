@@ -1,14 +1,11 @@
 import 'dart:io';
 
 import 'package:dio/dio.dart';
-import 'package:dio/io.dart';
+import 'package:flutter/foundation.dart';
 import 'package:get_it/get_it.dart';
 import 'package:injectable/injectable.dart';
-import 'package:logger/logger.dart';
 import 'package:pretty_dio_logger/pretty_dio_logger.dart';
 import 'package:ur_comfort_app/core/di/injection.config.dart';
-
-
 
 final getIt = GetIt.instance;
 
@@ -30,51 +27,14 @@ abstract class AppModule {
         },
       );
 
-  @singleton
-  Logger get logger => Logger();
-
-
-
   @lazySingleton
-  Dio dio(BaseOptions option, Logger logger) {
+  Dio dio(BaseOptions option) {
     final dio = Dio(option);
 
-    (dio.httpClientAdapter as IOHttpClientAdapter).onHttpClientCreate =
-        (client) {
-      client.findProxy = (uri) => "DIRECT";
-      client.connectionTimeout = const Duration(seconds: 30);
-      client.badCertificateCallback = (cert, host, port) => true;
-      return client;
-    };
-
-    dio.interceptors.addAll([
-      InterceptorsWrapper(
-        onRequest:
-            (RequestOptions options, RequestInterceptorHandler handler) async {
-          logger.i("📤 Sending Request: ${options.uri} ");
-
-          return handler.next(options);
-        },
-        onResponse:
-            (Response response, ResponseInterceptorHandler handler) async {
-          logger.i("✅ Response: ${response.statusCode} - ${response.data}");
-          return handler.next(response);
-        },
-        onError: (DioException e, ErrorInterceptorHandler handler) async {
-          logger.e("❌ Dio Error: ${e.message}");
-          return handler.next(e);
-        },
-      ),
-      PrettyDioLogger(
-        requestHeader: true,
-        requestBody: true,
-        responseBody: true,
-        responseHeader: true,
-        error: true,
-        compact: false,
-        maxWidth: 120,
-      ),
-    ]);
+    if (kDebugMode) {
+      // Headers and bodies stay out of the log: they can carry the user's token.
+      dio.interceptors.add(PrettyDioLogger(responseBody: false));
+    }
 
     return dio;
   }

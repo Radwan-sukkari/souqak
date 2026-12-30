@@ -30,7 +30,6 @@ class _SplashScreenState extends State<SplashScreen> {
     try {
       // إرسال FCM token
       String? token = await FirebaseMessaging.instance.getToken();
-      debugPrint('FCM Token: $token');
       if (token != null) {
         await _homeDataSource.sendFcmToken(token);
       }

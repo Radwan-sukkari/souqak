@@ -14,9 +14,6 @@ void main() async {
   );
   // طلب صلاحيات الإشعارات (مهم في iOS)
   await FirebaseMessaging.instance.requestPermission();
-  // الحصول   رمز الجهاز (FCM Token)
-  String? token = await FirebaseMessaging.instance.getToken();
-  print('رمز الجهاز FCM Token: $token');
 
   runApp(ComfortApp());
 }

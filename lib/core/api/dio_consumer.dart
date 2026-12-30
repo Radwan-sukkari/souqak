@@ -1,5 +1,4 @@
 import 'package:dio/dio.dart';
-import 'package:pretty_dio_logger/pretty_dio_logger.dart';
 
 import '../errors/dio_exceptions.dart';
 import 'api_consumer.dart';
@@ -14,14 +13,6 @@ class DioConsumer extends ApiConsumer {
     dio.options.connectTimeout = const Duration(minutes: 7); // وقت الاتصال
     dio.options.receiveTimeout = const Duration(minutes: 7); // وقت الاستقبال
     dio.options.sendTimeout = const Duration(minutes: 7);
-    // dio.interceptors.add(PrettyDioLogger(
-    //   request: true,
-    //   requestBody: true,
-    //   requestHeader: true,
-    //   responseBody: true,
-    //   error: true,
-    //
-    // ));
   }
 
   @override
