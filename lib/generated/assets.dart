@@ -29,7 +29,6 @@ class Assets {
   static const String imagesStartSearch = 'assets/images/start_search.png';
   static const String imagesTelegram = 'assets/images/telegram.png';
   static const String jsonCategory = 'assets/json/category.json';
-  static const String jsonDeletedCategory = 'assets/json/deleted_category.dart';
   static const String svgsAppNameSvg = 'assets/svgs/app_name_svg.svg';
   static const String svgsB = 'assets/svgs/b.svg';
   static const String svgsBed = 'assets/svgs/bed.svg';
