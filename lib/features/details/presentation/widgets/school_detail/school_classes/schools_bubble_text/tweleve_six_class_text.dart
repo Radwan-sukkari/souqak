@@ -24,7 +24,6 @@ class TwelveSixClassText extends StatelessWidget {
               ClassPage.name,
               queryParameters: {"id": id.toString(), "title": text},
             );
-            print("six text is clicked");
           },
           child: Text(
             text,

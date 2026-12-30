@@ -23,7 +23,7 @@ class TenFourthClassBubble extends StatelessWidget {
             "id":id.toString(),
             "title":title
 
-          });          print("fourth button is clicked");
+          });
         },
         child: SvgPicture.asset(Assets.svgsBuble4),
       ),

@@ -44,7 +44,6 @@ class _FiltersResultPageState extends State<FiltersResultPage> {
   @override
   void initState() {
     super.initState();
-print("list ${widget.filters}");
     _pagingController.addPageRequestListener((pageKey) {
       _loadMoreData(pageKey);
     });

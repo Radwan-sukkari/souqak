@@ -24,7 +24,7 @@ class TwelveSixClassBubble extends StatelessWidget {
             "id":id.toString(),
             "title":title
 
-          });          print("six button is clicked");
+          });
         },
         child: SvgPicture.asset(Assets.svgsBuble6),
       ),

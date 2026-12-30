@@ -23,7 +23,7 @@ class SevenKg1FirstClassBubble extends StatelessWidget {
             "id":id.toString(),
             "title":title
 
-          });          print("first button is clicked");
+          });
         },
         child: SvgPicture.asset(Assets.svgsBuble1),
       ),

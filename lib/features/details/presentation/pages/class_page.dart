@@ -33,7 +33,6 @@ class _ClassPageState extends State<ClassPage> {
 
   @override
   void initState() {
-    print("id ______________ ${widget.id}");
     detailBloc = getIt<DetailBloc>();
     detailBloc.add(TeacherAndImageClassEvent(classId: widget.id));
     super.initState();

@@ -36,7 +36,6 @@ class _FiltersCarGridState extends State<FiltersCarGrid> {
       filters.add(['model', model.toString()]);
     }
 
-    print("Filters to send as List<List>: $filters");
 
     context.goNamed(
       FiltersResultPage.name,
@@ -55,7 +54,6 @@ class _FiltersCarGridState extends State<FiltersCarGrid> {
       selectedMax = values.end;
     });
 
-    print('Min: $selectedMin, Max: $selectedMax');
   }
 
   @override
@@ -82,7 +80,6 @@ class _FiltersCarGridState extends State<FiltersCarGrid> {
                 setState(() {
                   selectedYear = selected;
                 });
-                print('Selected year: $selectedYear');
               },
             ),
             SizedBox(width: width(10)),
@@ -93,7 +90,6 @@ class _FiltersCarGridState extends State<FiltersCarGrid> {
                 setState(() {
                   selectedModel = selected;
                 });
-                print('Selected model: $selectedModel');
               },
             ),
           ],

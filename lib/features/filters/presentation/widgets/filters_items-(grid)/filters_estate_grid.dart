@@ -52,7 +52,6 @@ class _FiltersEstateGridState extends State<FiltersEstateGrid> {
     for (var item in selectedType) {
       filters.add(['type', item.toString()]);
     }
-    print("Filters to send as List<List>: $filters");
 
     context.goNamed(
       FiltersResultPage.name,
@@ -71,7 +70,6 @@ class _FiltersEstateGridState extends State<FiltersEstateGrid> {
       selectedMin = values.start;
       selectedMax = values.end;
     });
-    print('Min: $selectedMin, Max: $selectedMax');
   }
 
   @override
@@ -107,7 +105,6 @@ class _FiltersEstateGridState extends State<FiltersEstateGrid> {
                   setState(() {
                     selectedRooms = selected;
                   });
-                  print('Selected rooms: $selectedRooms');
                 },
               ),
               SizedBox(width: width(10)),
@@ -118,7 +115,6 @@ class _FiltersEstateGridState extends State<FiltersEstateGrid> {
                   setState(() {
                     selectedArea = selected;
                   });
-                  print('Selected area: $selectedArea');
                 },
               ),
             ],
@@ -133,7 +129,6 @@ class _FiltersEstateGridState extends State<FiltersEstateGrid> {
                   setState(() {
                     selectedFloor = selected;
                   });
-                  print('Selected floor: $selectedFloor');
                 },
               ),
               SizedBox(width: width(10)),
@@ -144,7 +139,6 @@ class _FiltersEstateGridState extends State<FiltersEstateGrid> {
                   setState(() {
                     selectedFloorsNumber = selected;
                   });
-                  print('Selected floors number: $selectedFloorsNumber');
                 },
               ),
             ],
@@ -159,7 +153,6 @@ class _FiltersEstateGridState extends State<FiltersEstateGrid> {
                   setState(() {
                     selectedIsFurnished = selected;
                   });
-                  print('Selected isFurnished: $selectedIsFurnished');
                 },
               ),
               SizedBox(width: width(10),),
@@ -171,7 +164,6 @@ class _FiltersEstateGridState extends State<FiltersEstateGrid> {
                   setState(() {
                     selectedType = selected;
                   });
-                  print('Selected type: $selectedIsFurnished');
                 },
               ),
             ],

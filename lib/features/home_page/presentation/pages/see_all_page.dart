@@ -16,7 +16,6 @@ class SeeAllPage extends StatefulWidget {
 class _SeeAllPageState extends State<SeeAllPage> {
   @override
   void initState() {
-    print(widget.type);
     // TODO: implement initState
     super.initState();
   }

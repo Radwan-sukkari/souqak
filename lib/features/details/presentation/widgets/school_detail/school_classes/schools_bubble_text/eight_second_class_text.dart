@@ -22,7 +22,6 @@ class EightSecondClassText extends StatelessWidget {
             "id":id.toString(),
             "title":text
           });
-          print("second text is clicked");
         },
         child: Text(
           text,

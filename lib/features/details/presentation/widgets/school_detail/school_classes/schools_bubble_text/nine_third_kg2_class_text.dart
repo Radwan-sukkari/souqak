@@ -23,7 +23,7 @@ class NineThirdKg2ClassText extends StatelessWidget {
               "id":id.toString(),
               "title":text
 
-            });            print("third text is clicked");
+            });
           },
           child: Text(
         text,            style: Theme.of(context).textTheme.bodySmall!.copyWith(

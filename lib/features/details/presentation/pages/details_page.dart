@@ -47,7 +47,6 @@ class _DetailsPageState extends State<DetailsPage> {
     detailBloc.add(GetDetailEvent(slug: widget.slug));
     detailBloc.add(ContactUsEvent());
     super.initState();
-    print(widget.isSchool);
   }
 
   @override

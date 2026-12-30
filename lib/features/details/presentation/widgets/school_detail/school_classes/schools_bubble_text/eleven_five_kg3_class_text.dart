@@ -24,7 +24,6 @@ class ElevenFiveKg3ClassText extends StatelessWidget {
               "title":text
 
             });
-            print("fifth text is clicked");
           },
           child: Text(
             text,

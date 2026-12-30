@@ -23,7 +23,6 @@ class ElevenFiveKg3ClassBubble extends StatelessWidget {
             "title":title
 
           });
-          print("fifth button is clicked");
         },
         child: SvgPicture.asset(Assets.svgsBuble5),
       ),

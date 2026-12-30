@@ -41,7 +41,6 @@ class _FiltersMobileGridState extends State<FiltersMobileGrid> {
       filters.add(['year', year.toString()]);
     }
 
-    print("Filters to send as List<List>: $filters");
 
     context.goNamed(
       FiltersResultPage.name,
@@ -74,7 +73,6 @@ class _FiltersMobileGridState extends State<FiltersMobileGrid> {
                 setState(() {
                   selectedBrand = selected;
                 });
-                print('Selected rooms: $selectedBrand');
               },
             ),
             SizedBox(width: width(10)),
@@ -85,7 +83,6 @@ class _FiltersMobileGridState extends State<FiltersMobileGrid> {
                 setState(() {
                   selectedModel = selected;
                 });
-                print('Selected rooms: $selectedModel');
               },
             ),
           ],
@@ -100,10 +97,6 @@ class _FiltersMobileGridState extends State<FiltersMobileGrid> {
                 setState(() {
                   selectedYear = selected;
                 });
-                print(
-                  'Selected rooms: $selectedYear'
-                  ,
-                );
               },
             ),
           ],
@@ -120,6 +113,5 @@ class _FiltersMobileGridState extends State<FiltersMobileGrid> {
       selectedMax = values.end;
     });
 
-    print('Min: $selectedMin, Max: $selectedMax');
   }
 }

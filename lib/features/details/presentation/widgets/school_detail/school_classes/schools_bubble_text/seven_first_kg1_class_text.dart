@@ -25,7 +25,7 @@ class SevenFirstKg1ClassText extends StatelessWidget {
               "id":id.toString(),
               "title":text
 
-            });            print("first text is clicked ");
+            });
           },
           child: Text(
           text,

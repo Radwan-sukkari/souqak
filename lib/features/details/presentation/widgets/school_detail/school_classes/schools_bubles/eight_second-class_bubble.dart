@@ -21,7 +21,7 @@ class EightSecondClassBubble extends StatelessWidget {
           context.pushNamed(ClassPage.name,queryParameters: {
             "id":id.toString(),
             "title":title
-          });          print("second button is clicked");
+          });
         },
         child: SvgPicture.asset(Assets.svgsBuble2),
       ),

@@ -34,7 +34,6 @@ class _FiltersBuildingGridState extends State<FiltersBuildingGrid> {
       filters.add(['brand', brand.toString()]);
     }
 
-    print("Filters to send as List<List>: $filters");
 
     context.goNamed(
       FiltersResultPage.name,
@@ -53,7 +52,6 @@ class _FiltersBuildingGridState extends State<FiltersBuildingGrid> {
       selectedMax = values.end;
     });
 
-    print('Min: $selectedMin, Max: $selectedMax');
   }
 
   @override
@@ -79,7 +77,6 @@ class _FiltersBuildingGridState extends State<FiltersBuildingGrid> {
                 setState(() {
                   selectedType = selected;
                 });
-                print('Selected type: $selectedType');
               },
             ),
             SizedBox(width: width(10)),
@@ -90,7 +87,6 @@ class _FiltersBuildingGridState extends State<FiltersBuildingGrid> {
                 setState(() {
                   selectedBrand = selected;
                 });
-                print('Selected brand: $selectedBrand');
               },
             ),
           ],

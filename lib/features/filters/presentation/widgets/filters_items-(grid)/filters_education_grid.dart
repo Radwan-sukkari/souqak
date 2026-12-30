@@ -23,7 +23,6 @@ class _FiltersEducationGridState extends State<FiltersEducationGrid> {
 
   void _onSubmitFilters() {
 
-    print("Filters to send: $selectedClasses");
     context.goNamed(
       FiltersResultPage.name,
       extra: {'schoolClasses': selectedClasses, 'type': "school", 'address': address.text},
@@ -52,7 +51,6 @@ class _FiltersEducationGridState extends State<FiltersEducationGrid> {
               setState(() {
                 selectedClasses = selected;
               });
-              print('Selected area: $selectedClasses');
             },
           ),
         ),

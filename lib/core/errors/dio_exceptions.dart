@@ -27,7 +27,6 @@ Future<T> throwAppException<T>(
         // نعيد المحاولة
         final message = "فشل الاتصال... المحاولة رقم $attempt";
         showMessage(message);
-        print("🔁 Retry attempt #$attempt (timeout/network)");
 
         if (attempt > maxRetries) {
           showMessage("فشل الاتصال بعد $attempt محاولات");
@@ -42,12 +41,10 @@ Future<T> throwAppException<T>(
       final backendMessage = e.response?.data?['arMessage'] ??
           "حدث خطأ غير متوقع في الخادم.";
       showMessage(backendMessage);
-      print("❌ Dio error (non-retryable): ${e.message}");
       rethrow;
     } on SocketException {
       attempt++;
       showMessage("لا يوجد اتصال بالإنترنت. المحاولة رقم $attempt...");
-      print("❌ No internet connection");
 
       if (attempt > maxRetries) {
         showMessage("فشل الاتصال بعد $attempt محاولات");
@@ -57,7 +54,6 @@ Future<T> throwAppException<T>(
       await Future.delayed(retryDelay);
     } catch (e) {
       // 🧩 أخطاء مثل parsing أو أي Exception غير متوقعة
-      print("⚠️ Unexpected error: $e");
       showMessage("حدث خطأ غير متوقع، الرجاء المحاولة لاحقًا.");
       rethrow;
     }

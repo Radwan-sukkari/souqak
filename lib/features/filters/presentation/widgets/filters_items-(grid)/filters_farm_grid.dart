@@ -41,7 +41,6 @@ class _FiltersFarmGridState extends State<FiltersFarmGrid> {
       filters.add(['bedrooms', item.toString()]);
     }
 
-    print("Filters to send as List<List>: $filters");
 
     context.goNamed(
       FiltersResultPage.name,
@@ -86,7 +85,6 @@ class _FiltersFarmGridState extends State<FiltersFarmGrid> {
                   setState(() {
                     selectedBathRooms = selected;
                   });
-                  print('Selected bathrooms: $selectedBathRooms');
                 },
               ),
               SizedBox(width: width(10)),
@@ -97,7 +95,6 @@ class _FiltersFarmGridState extends State<FiltersFarmGrid> {
                   setState(() {
                     selectedSize = selected;
                   });
-                  print('Selected size: $selectedSize');
                 },
               ),
             ],
@@ -112,7 +109,6 @@ class _FiltersFarmGridState extends State<FiltersFarmGrid> {
                 setState(() {
                   selectedBedRoom = selected;
                 });
-                print('Selected bedrooms: $selectedBedRoom');
               },
             ),
           ),
@@ -131,6 +127,5 @@ class _FiltersFarmGridState extends State<FiltersFarmGrid> {
       selectedMax = values.end;
     });
 
-    print('Min: $selectedMin, Max: $selectedMax');
   }
 }

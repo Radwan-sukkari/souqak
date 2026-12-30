@@ -40,7 +40,6 @@ class _AllCategoryItemsPageState extends State<AllCategoryItemsPage> {
 
   @override
   void initState() {
-    print(" is Urgent ${widget.isUrgent}");
     super.initState();
     filterBloc = getIt<FiltersBloc>();
   }

@@ -22,7 +22,6 @@ class TenFourthClassText extends StatelessWidget {
                       ClassPage.name,
                       queryParameters: {"id": id.toString(), "title": text},
                     );
-                    print(" fourth text is clicked");
                   },
        child: Text(
          text,
