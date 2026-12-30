@@ -67,4 +67,4 @@ Every push is analyzed and tested on Flutter 3.47.
 
 ---
 
-<sub>The code is © Radwan Sukkari. The name, the logo and the pictures belong to the app's owner. See <a href="NOTICE.md">NOTICE.md</a>.</sub>
+<sub>The code is © Radwan Sukkari and is shown with the agreement of the app's owner, who owns the name, the logo and the pictures. See <a href="NOTICE.md">NOTICE.md</a>.</sub>

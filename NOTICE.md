@@ -1,5 +1,7 @@
 # Notices
 
+This repository is public with the agreement of Souqak's owner.
+
 - **Code:** © Radwan Sukkari. All rights reserved.
 - **App name, logo, splash screen and pictures:** they belong to the owner of Souqak.
 - **Screens** in `docs/screens/`: taken from the running app.
